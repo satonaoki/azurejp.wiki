@@ -17,3 +17,7 @@
 * Stack Overflow
  * http://ja.stackoverflow.com/questions/tagged/azure
  * http://stackoverflow.com/questions/tagged/azure
+
+* MSDN Forums
+ * https://social.msdn.microsoft.com/Forums/ja-JP/home?category=azure
+ * https://social.msdn.microsoft.com/Forums/en-US/home?category=windowsazureplatform
