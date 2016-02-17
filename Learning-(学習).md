@@ -33,3 +33,6 @@
 * MVA (Microsoft Virtual Academy) (動画)
  * https://mva.microsoft.com/
  * https://mva.microsoft.com/search/SearchResults.aspx#!orderby=publishedtime&lang=1041
+
+* YouTube (動画)
+ * https://www.youtube.com/playlist?list=PL1RqQ3kddIpaOvG8nY4BzvuaZjoIMThE3
