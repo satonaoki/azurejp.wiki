@@ -9,7 +9,6 @@
 * Facebook
  * https://www.facebook.com/groups/1641913796067434/
  * https://www.facebook.com/jazug.jp/
- * https://www.facebook.com/microsoftazure/
  
 * Qiita
  * https://qiita.com/tags/azure
