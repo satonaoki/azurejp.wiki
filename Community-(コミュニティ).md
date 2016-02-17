@@ -13,10 +13,10 @@
 * Qiita
  * https://qiita.com/tags/azure
 
-* Stack Overflow
+* Stack Overflow/スタック オーバーフロー
  * http://ja.stackoverflow.com/questions/tagged/azure
  * http://stackoverflow.com/questions/tagged/azure
 
-* MSDN Forums
+* MSDN Forums/MSDNフォーラム
  * https://social.msdn.microsoft.com/Forums/ja-JP/home?category=azure
  * https://social.msdn.microsoft.com/Forums/en-US/home?category=windowsazureplatform
