@@ -1,5 +1,6 @@
-* JAZUG
- * http://r.jazug.jp/
+* User Group (ユーザー グループ)
+ * JAZUG - http://r.jazug.jp/
+ * Tokyo Azure Meetup - http://www.meetup.com/Tokyo-Azure-Meetup/
 
 * Twitter
  * https://twitter.com/hashtag/azurejp
