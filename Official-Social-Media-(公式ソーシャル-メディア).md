@@ -9,6 +9,7 @@
 * Twitter
  * https://twitter.com/Azure
  * https://twitter.com/msdevjp
+ * https://twitter.com/TechNetJ
  * http://blogs.technet.com/b/mssvrpmj/
 
 * Facebook
