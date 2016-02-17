@@ -5,6 +5,9 @@
 * On-Demand Webinar
  * https://technet.microsoft.com/ja-jp/mt622143
 
+* Docs.com
+ * https://docs.com/cloudcamp
+
 * Channel 9
  * https://channel9.msdn.com/Search?term=Azure#ch9Search&lang-ja=ja
  * https://channel9.msdn.com/Azure
