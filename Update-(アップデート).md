@@ -8,6 +8,9 @@
  * https://docs.com/satonaoki/9280/azure-council-experts-ace-microsoft-azure
  * http://www.slideshare.net/search/?q=azureupdate
 
+* オンデマンド セミナー「Azure 最新機能アップデート」
+ * https://technet.microsoft.com/ja-jp/mt622143#azure
+
 * Official Blog (公式ブログ)
  * https://azure.microsoft.com/en-us/blog/
  * http://blogs.msdn.com/b/satonaoki/
