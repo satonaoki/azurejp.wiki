@@ -1,0 +1,23 @@
+* Service Updates (サービス アップデート)
+ * https://azure.microsoft.com/en-us/updates/
+ * https://azureupdatesj.wordpress.com/
+
+* ACE Azureアップデート情報
+ * https://satonaoki.wordpress.com/tag/azureupdate/
+ * http://a-c-e.biz/activity/update/
+ * https://docs.com/satonaoki/9280/azure-council-experts-ace-microsoft-azure
+ * http://www.slideshare.net/search/?q=azureupdate
+
+* Official Blog (公式ブログ)
+ * https://azure.microsoft.com/en-us/blog/
+ * http://blogs.msdn.com/b/satonaoki/
+ * http://blogs.technet.com/b/mssvrpmj/
+ * http://blogs.msdn.com/b/devamm/archive/tags/azure+blog/
+ * http://blogs.technet.com/b/jpitpro/archive/tags/azure+blog/
+ * http://blogs.msdn.com/b/visualstudio_jpn/archive/tags/azure/
+
+* ブチザッキ
+ * https://buchizo.wordpress.com/tag/update/
+
+* Azureアップデートに付いて行く会
+ * https://www.facebook.com/groups/1641913796067434/
