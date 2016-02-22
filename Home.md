@@ -83,6 +83,7 @@ Welcome to the azurejp wiki!
  * Visual Studio Application Insights
 
 * Management & Security (管理とセキュリティ)
+ * Azure Resource Manager
  * Azure Portal
  * Azure Scheduler
  * Azure Automation
