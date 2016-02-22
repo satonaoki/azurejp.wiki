@@ -91,5 +91,6 @@ Welcome to the azurejp wiki!
  * Azure Security Center
 
 * Others
+ * Microsoft PowerApps
  * Power BI
  * Microsoft Operations Management Suite
