@@ -29,6 +29,9 @@
  * https://channel9.msdn.com/Search?term=Azure#ch9Search&lang-ja=ja
  * https://channel9.msdn.com/Azure
  * https://channel9.msdn.com/Events/Microsoft-Azure
+ * Azure Minutes: https://channel9.msdn.com/Series/Azure-Minutes
+ * Cloud への道 -Microsoft Azure を題材に-: https://channel9.msdn.com/Series/road-to-cloud
+ * Azure Thursday Japan: https://channel9.msdn.com/Blogs/Azure-Thursday-JP
 
 * MVA (Microsoft Virtual Academy) (動画)
  * https://mva.microsoft.com/
