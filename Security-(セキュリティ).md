@@ -10,6 +10,7 @@
  * Microsoftクラウド サービスとネットワーク セキュリティ: https://azure.microsoft.com/ja-jp/documentation/articles/best-practices-network-security/
  * Microsoft Azureのセキュリティ、プライバシー、コンプライアンス: http://download.microsoft.com/download/3/D/8/3D8D9E96-A07B-4BB0-A06F-78916BCC773D/MicrosoftAzure-SecurityPrivacyCompliance.pdf
  * Microsoft Azureのネットワーク セキュリティ: http://download.microsoft.com/download/8/0/A/80ABD45E-BF1B-4235-A1C4-C8C43113CE70/AzureNetworkSecurity_v3_Mar2015.pdf
+ * Request for Information (情報提供依頼書) に対する標準的な回答: セキュリティおよびプライバシー: https://download.microsoft.com/download/1/3/6/13635ECF-4C22-4A4C-80BD-B1F3ECBFDC7D/Standard%20Response%20to%20Request%20for%20Information%20Windows%20Azure%20Security%20Privacy.docx
  * Microsoft Azureのプライバシーの概要: http://download.microsoft.com/download/3/D/8/3D8D9E96-A07B-4BB0-A06F-78916BCC773D/Microsoft%20Azure%20Privacy%20Overview%20-%20FINAL.pdf
  * クラウド コンピューティング時代のプライバシー: マイクロソフトの視点: https://download.microsoft.com/download/7/9/B/79B6842D-D082-49BB-9BF7-135C244AFDB2/Privacy%20in%20the%20Cloud%20Computing%20Era_Japanese.pdf
  * クラウドの透明性に対するマイクロソフトのアプローチ: https://download.microsoft.com/download/9/2/2/922C2C79-861A-453C-A0C0-55C25234515B/The-Microsoft-Approach-to-Cloud-Transparency-JA.pdf
