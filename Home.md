@@ -13,9 +13,7 @@ Welcome to the azurejp wiki!
 * [Security (セキュリティ)](https://github.com/satonaoki/azurejp/wiki/Security-(%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3))
 
 * Compute (コンピューティング)
- * Azure Virtual Machines
-  * [Windows VM](https://github.com/satonaoki/azurejp/wiki/Windows-VM)
-  * Linux VM
+ * [Azure Virtual Machines](https://github.com/satonaoki/azurejp/wiki/Azure-Virtual-Machines)
  * Azure Cloud Services
  * Azure Batch
  * Azure RemoteApp
