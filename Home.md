@@ -14,8 +14,8 @@ Welcome to the azurejp wiki!
 
 * Compute (コンピューティング)
  * Azure Virtual Machines
-  * [Windows VM](https://github.com/satonaoki/azurejp/wiki/Windows-VM)
-  * Linux VM
+  - [Windows VM](https://github.com/satonaoki/azurejp/wiki/Windows-VM)
+  - Linux VM
  * Azure Cloud Services
  * Azure Batch
  * Azure RemoteApp
