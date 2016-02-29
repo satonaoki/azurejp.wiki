@@ -23,6 +23,9 @@
  * https://www.microsoft.com/en-us/server-cloud/roadmap/
  * https://www.microsoft.com/ja-jp/server-cloud/roadmap/
 
+* @IT Microsoft Azure最新機能フォローアップ
+ * http://www.atmarkit.co.jp/ait/series/1845/
+
 * ブチザッキ
  * https://buchizo.wordpress.com/tag/update/
 
