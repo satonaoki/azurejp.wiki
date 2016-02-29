@@ -95,5 +95,5 @@ Welcome to the azurejp wiki!
 
 * Others
  * Microsoft PowerApps
- * Power BI
+ * [Power BI](https://github.com/satonaoki/azurejp/wiki/Power-BI)
  * Microsoft Operations Management Suite
