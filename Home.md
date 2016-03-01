@@ -11,6 +11,9 @@ Welcome to the azurejp wiki!
 * [Learning (学習)](https://github.com/satonaoki/azurejp/wiki/Learning-(%E5%AD%A6%E7%BF%92))
 * [Community (コミュニティ)](https://github.com/satonaoki/azurejp/wiki/Community-(%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3))
 * [Security (セキュリティ)](https://github.com/satonaoki/azurejp/wiki/Security-(%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3))
+* [Support (サポート)](https://github.com/satonaoki/azurejp/wiki/Support-(%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88))
+
+# Azure Services (Azure サービス)
 
 * Compute (コンピューティング)
  * [Azure Virtual Machines](https://github.com/satonaoki/azurejp/wiki/Azure-Virtual-Machines)
