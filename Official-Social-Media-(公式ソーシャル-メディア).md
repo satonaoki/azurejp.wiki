@@ -6,11 +6,20 @@
  * http://blogs.technet.com/b/jpitpro/archive/tags/azure+blog/
  * http://blogs.msdn.com/b/visualstudio_jpn/archive/tags/azure/
 
+* Facebook
+ * https://www.facebook.com/microsoftazure
+
 * Twitter
- * https://twitter.com/Azure
  * https://twitter.com/msdevjp
  * https://twitter.com/TechNetJ
  * https://twitter.com/mssvrpmj
+ * https://twitter.com/Claudia_Azure
+ * https://twitter.com/Azure
+ * https://twitter.com/MSCloud
+ * https://twitter.com/AzureSupport
+ * https://twitter.com/logicappsio
+ * https://twitter.com/AzureMobileEng
+ * https://twitter.com/DocumentDB
+ * https://twitter.com/azuread
+ * https://twitter.com/AzureBackup
 
-* Facebook
- * https://www.facebook.com/microsoftazure
