@@ -10,5 +10,15 @@
 
 # Linux VM
 
-* Red Hat on Azure
+* Linux on Azure-Endorsed Distributions (Azure での動作保証済み Linux ディストリビューション)
+ * https://azure.microsoft.com/en-us/documentation/articles/virtual-machines-linux-endorsed-distributions/
+ * https://azure.microsoft.com/ja-jp/documentation/articles/virtual-machines-linux-endorsed-distributions/
+
+* Red Hat
  * http://www.azured.jp/
+
+* CentOS
+ * http://www.miraclelinux.com/product-service/linux-solution/centos-support
+
+* Asianux (MIRACLE LINUX)
+ * http://www.miraclelinux.com/product-service/azure
