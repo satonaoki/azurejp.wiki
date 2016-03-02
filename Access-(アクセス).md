@@ -1,0 +1,22 @@
+* Free Trial (無料評価版): 20,500円分の無料枠を1か月
+ * https://azure.microsoft.com/en-us/free/
+ * https://azure.microsoft.com/ja-jp/free/
+
+* Visual Studio Dev Essentials: 毎月3,000円の無料枠を1年間
+ * https://azure.microsoft.com/en-us/pricing/member-offers/vs-dev-essentials/
+ * https://azure.microsoft.com/ja-jp/pricing/member-offers/vs-dev-essentials/
+ * https://www.visualstudio.com/en-us/products/visual-studio-dev-essentials-vs.aspx
+ * https://www.visualstudio.com/ja-jp/products/visual-studio-dev-essentials-vs.aspx
+
+* MSDNサブスクライバー: 毎月最大15,500円の無料枠を毎月
+ * https://azure.microsoft.com/en-us/pricing/member-offers/msdn-benefits/
+ * https://azure.microsoft.com/ja-jp/pricing/member-offers/msdn-benefits/
+
+* DreamSpark (学生向け)
+ * https://www.dreamspark.com/Product/Product.aspx?productid=99
+
+* BizSpark (スタートアップ向け)
+ * https://azure.microsoft.com/en-us/pricing/member-offers/bizspark-startups/
+ * https://azure.microsoft.com/ja-jp/pricing/member-offers/bizspark-startups/
+ * https://www.microsoft.com/bizspark/
+ * https://www.microsoft.com/ja-jp/ventures/BizSpark.aspx
