@@ -20,6 +20,7 @@
  * https://twitter.com/logicappsio
  * https://twitter.com/AzureMobileEng
  * https://twitter.com/DocumentDB
+ * https://twitter.com/MSFTAzureMedia
  * https://twitter.com/azuread
  * https://twitter.com/AzureBackup
 
