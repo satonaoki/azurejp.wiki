@@ -1,4 +1,4 @@
-Welcome to the azurejp wiki!
+azurejp - Azure関連リンクまとめ
 
 * Azure
  * https://azure.microsoft.com/en-us/
