@@ -1,6 +1,8 @@
 * Microsoft Japan Cloud Camp
  * https://docs.com/cloudcamp#collection
 
+# 2016
+
 * Ignite 2016 (2016/09/26-30)
  * https://ignite.microsoft.com/
 
@@ -13,6 +15,8 @@
 
 * Azure Deep Dive Part 2 (2016/02/22)
  * https://docs.com/cloudcamp/2630/azure-deep-dive-part-2-2016-02-22
+
+# 2015
 
 * Azure Deep Dive (2015/10/05)
  * https://docs.com/cloudcamp/1017/2015-10-05azure-deep-dive
@@ -38,6 +42,8 @@
 
 * Build 2015 (2015/04/29-05/01)
  * https://channel9.msdn.com/Events/Build/2015
+
+# 2014
 
 * The Microsoft Conference 2014 (2014/10/23-24)
  * https://www.microsoft.com/ja-jp/events/msc/2014/
