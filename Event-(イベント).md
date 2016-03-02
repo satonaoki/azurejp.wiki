@@ -55,5 +55,8 @@
 * de:code 2014 (2014/05/29-30)
  * https://channel9.msdn.com/Events/de-code/2014
 
+* TechEd North America 2014 (2014/05/12-15)
+ * https://channel9.msdn.com/Events/TechEd/NorthAmerica/2014
+
 * Build 2014 (2014/04/02-04)
  * https://channel9.msdn.com/Events/Build/2014
