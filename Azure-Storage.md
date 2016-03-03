@@ -1,6 +1,7 @@
 * Azure Storage
  * https://azure.microsoft.com/en-us/services/storage/
  * https://azure.microsoft.com/ja-jp/services/storage/
+
 # Tool (ツール)
 
 * Microsoft Azure Storage Explorer (GUI, Mac/Linux/Winwows, Blob (Table/Queue/File coming soon))
