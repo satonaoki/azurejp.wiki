@@ -1,3 +1,23 @@
+# Azure サブスクリプションなしで試用できる機能
+
+* Azure App Service (Web Apps/Mobile Apps/Logic Apps)
+ * https://tryappservice.azure.com/
+
+* Azure Service Fabric
+ * http://aka.ms/tryservicefabric
+
+* Azure Machine Learning
+ * https://studio.azureml.net/
+
+* Azure DocumentDB
+ * https://www.documentdb.com/sql/demo
+
+* Visual Studio Team Services
+ * https://azure.microsoft.com/en-us/services/visual-studio-team-services/
+ * https://azure.microsoft.com/ja-jp/services/visual-studio-team-services/
+
+# Azure サブスクリプション
+
 * Microsoft Azure サブスクリプション申し込み Step by Step
  * https://msdn.microsoft.com/ja-jp/ee943806
 
