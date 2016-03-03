@@ -46,7 +46,7 @@ azurejp - Azure関連リンクまとめ
  * Azure SQL Database
  * Azure DocumentDB
  * Azure Redis Cache
- * Azure Storage
+ * [Azure Storage](https://github.com/satonaoki/azurejp/wiki/Azure-Storage)
  * Azure StorSimple
  * Azure Search
  * Azure SQL Data Warehouse
