@@ -1,13 +1,7 @@
-# スライド
-
-* Microsoft Japan Cloud Camp
- * https://docs.com/cloudcamp#collection
-
-* Docs.com
- * https://docs.com/ja-jp/search?q=Azure
-
-* SlideShare
- * http://www.slideshare.net/search/?q=Azure
+* Seminar/Hands-on/Webinar (セミナー/ハンズオン/ウェビナー)
+ * https://technet.microsoft.com/ja-jp/dn308916
+ * https://azure.microsoft.com/ja-jp/community/events/
+ * https://azure.microsoft.com/ja-jp/overview/webinars/
 
 # 2016
 
