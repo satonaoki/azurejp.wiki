@@ -21,3 +21,12 @@
 * MSDN Forums/MSDNフォーラム
  * https://social.msdn.microsoft.com/Forums/ja-JP/home?category=azure
  * https://social.msdn.microsoft.com/Forums/en-US/home?category=windowsazureplatform
+
+* Community Event (コミュニティ イベント)
+ * https://jazug.doorkeeper.jp/
+ * https://www.doorkeeper.jp/events?q=Azure
+ * http://connpass.com/search/?q=azure
+ * https://atnd.org/events/search?q%5Btitle_or_description_or_place_or_address_cont%5D=Azure
+ * http://eventdots.jp/tagpage/azure
+ * http://eventdots.jp/event/search?keyword=Azure
+ * http://azusaar.appspot.com/?q=Azure
