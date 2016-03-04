@@ -23,7 +23,7 @@
  * https://docs.com/ja-jp/search?q=azure
 
 * SlideShare (スライド)
- * http://www.slideshare.net/search/slideshow_ajax?lang=ja&q=azure
+ * http://www.slideshare.net/search/?q=azure
 
 * Channel 9 (動画)
  * https://channel9.msdn.com/Search?term=Azure#ch9Search&lang-ja=ja
