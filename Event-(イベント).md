@@ -1,5 +1,13 @@
+# スライド
+
 * Microsoft Japan Cloud Camp
  * https://docs.com/cloudcamp#collection
+
+* Docs.com
+ * https://docs.com/ja-jp/search?q=Azure
+
+* SlideShare
+ * http://www.slideshare.net/search/?q=Azure
 
 # 2016
 
