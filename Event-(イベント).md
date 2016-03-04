@@ -3,6 +3,16 @@
  * https://azure.microsoft.com/ja-jp/community/events/
  * https://azure.microsoft.com/ja-jp/overview/webinars/
 
+* Community Event (コミュニティ イベント)
+ * https://jazug.doorkeeper.jp/
+ * https://www.doorkeeper.jp/events?q=Azure
+ * http://connpass.com/search/?q=azure
+ * https://atnd.org/events/search?q%5Btitle_or_description_or_place_or_address_cont%5D=Azure
+ * http://eventdots.jp/tagpage/azure
+ * http://eventdots.jp/event/search?keyword=Azure
+ * http://azusaar.appspot.com/?q=Azure
+ * http://www.meetup.com/find/?keywords=Azure
+
 # 2016
 
 * Ignite 2016 (2016/09/26-30)
