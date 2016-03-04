@@ -14,6 +14,7 @@
  * https://technet.microsoft.com/ja-jp/dn308916
  * https://azure.microsoft.com/ja-jp/community/events/
  * https://azure.microsoft.com/ja-jp/overview/webinars/
+ * https://technet.microsoft.com/ja-jp/mt651712
 
 * On-Demand Webinar (オンデマンド ウェビナー)
  * https://technet.microsoft.com/ja-jp/mt622143
