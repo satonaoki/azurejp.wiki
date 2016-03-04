@@ -30,3 +30,4 @@
  * http://eventdots.jp/tagpage/azure
  * http://eventdots.jp/event/search?keyword=Azure
  * http://azusaar.appspot.com/?q=Azure
+ * http://www.meetup.com/find/?keywords=Azure
