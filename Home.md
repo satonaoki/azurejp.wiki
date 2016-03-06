@@ -56,7 +56,7 @@ azurejp - Azure関連リンクまとめ
  * Azure Data Lake Analytics
  * Azure Data Lake Store
  * Azure HDInsight
- * Azure Machine Learning
+ * [Azure Machine Learning](https://github.com/satonaoki/azurejp/wiki/Azure-Machine-Learning)
  * Azure Stream Analytics
  * Azure Data Factory
  * Azure Data Catalog
