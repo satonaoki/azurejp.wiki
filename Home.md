@@ -29,7 +29,7 @@ azurejp - Azure関連リンクまとめ
  * Azure Cloud Services
  * Azure Batch
  * Azure RemoteApp
- * Azure Service Fabric
+ * [Azure Service Fabric](https://github.com/satonaoki/azurejp/wiki/Azure-Service-Fabric)
  * Azure Container Service
 
 * Web & Mobile (Web とモバイル)
