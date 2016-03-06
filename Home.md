@@ -44,7 +44,7 @@ azurejp - Azure関連リンクまとめ
 
 * Data & Storage (データとストレージ) 
  * Azure SQL Database
- * Azure DocumentDB
+ * [Azure DocumentDB](https://github.com/satonaoki/azurejp/wiki/Azure-DocumentDB)
  * Azure Redis Cache
  * [Azure Storage](https://github.com/satonaoki/azurejp/wiki/Azure-Storage)
  * Azure StorSimple
