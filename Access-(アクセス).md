@@ -16,6 +16,12 @@
  * https://azure.microsoft.com/en-us/services/visual-studio-team-services/
  * https://azure.microsoft.com/ja-jp/services/visual-studio-team-services/
 
+# Azure サブスクリプションがあれば無料で使える機能
+
+* Azure で利用できる無料の機能
+ * https://azure.microsoft.com/en-us/free/pricing-offers/
+ * https://azure.microsoft.com/ja-jp/free/pricing-offers/
+
 # Azure サブスクリプション
 
 * Microsoft Azure サブスクリプション申し込み Step by Step
