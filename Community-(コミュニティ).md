@@ -3,7 +3,7 @@
  * Tokyo Azure Meetup - http://www.meetup.com/Tokyo-Azure-Meetup/
 
 * Twitter
- * https://twitter.com/hashtag/azurejp
+ * https://twitter.com/hashtag/azurejp | http://tgb.io/azurejp/272508
  * https://twitter.com/hashtag/jazug
  * https://twitter.com/hashtag/azure
 
