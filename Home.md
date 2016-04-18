@@ -24,6 +24,8 @@ azurejp - Azure関連リンクまとめ
 
 * [Cloud Design Patterns (クラウド デザイン パターン)](https://github.com/satonaoki/azurejp/wiki/Cloud-Design-Patterns-(%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3-%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3))
 
+* [OSS](https://github.com/satonaoki/azurejp/wiki/OSS)
+
 # Azure Services (Azure サービス)
 
 * Compute (コンピューティング)
