@@ -6,3 +6,6 @@
 
 * Microsoft Azure サポート チーム サイト
  * http://blogs.msdn.com/b/dsazurejp/
+
+* Japan Azure Technical Support Engineers' Blog
+ * https://blogs.technet.microsoft.com/jpaztech/
