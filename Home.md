@@ -26,6 +26,8 @@ azurejp - Azure関連リンクまとめ
 
 * [OSS](https://github.com/satonaoki/azurejp/wiki/OSS)
 
+* [Azure Marketplace](https://github.com/satonaoki/azurejp/wiki/Azure-Marketplace)
+
 # Azure Services (Azure サービス)
 
 * Compute (コンピューティング)
