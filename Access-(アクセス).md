@@ -37,6 +37,9 @@
  * https://www.visualstudio.com/en-us/products/visual-studio-dev-essentials-vs.aspx
  * https://www.visualstudio.com/ja-jp/products/visual-studio-dev-essentials-vs.aspx
 
+* Microsoft IT Pro Cloud Essentials: 毎月3,000円の無料枠を1年間
+ * https://www.itprocloudessentials.com/
+
 * MSDNサブスクライバー: 毎月最大15,500円の無料枠を毎月
  * https://azure.microsoft.com/en-us/pricing/member-offers/msdn-benefits/
  * https://azure.microsoft.com/ja-jp/pricing/member-offers/msdn-benefits/
