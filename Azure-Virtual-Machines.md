@@ -25,3 +25,16 @@
 
 * Asianux (MIRACLE LINUX)
  * http://www.miraclelinux.com/product-service/azure
+
+# Maintenance (メンテナンス)
+
+* Azure VM のメンテナンス FAQ
+ * https://blogs.technet.microsoft.com/jpaztech/2016/03/25/azure-vm-sinins-maintenance-faq/
+
+* Planned maintenance for virtual machines in Azure (Azure での Windows 仮想マシンに対する計画的なメンテナンス)
+ * https://azure.microsoft.com/en-us/documentation/articles/virtual-machines-windows-planned-maintenance/
+ * https://azure.microsoft.com/ja-jp/documentation/articles/virtual-machines-windows-planned-maintenance/
+
+* Manage the availability of virtual machines (仮想マシンの可用性の管理)
+ * https://azure.microsoft.com/en-us/documentation/articles/virtual-machines-windows-manage-availability/
+ * https://azure.microsoft.com/ja-jp/documentation/articles/virtual-machines-windows-manage-availability/
