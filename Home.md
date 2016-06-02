@@ -103,7 +103,7 @@ azurejp - Azure関連リンクまとめ
  * Visual Studio Application Insights
 
 * Management & Security (管理とセキュリティ)
- * Azure Resource Manager
+ * [Azure Resource Manager](https://github.com/satonaoki/azurejp/wiki/Azure-Resource-Manager)
  * Azure Portal
  * Azure Scheduler
  * Azure Automation
