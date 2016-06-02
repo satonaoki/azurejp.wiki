@@ -10,5 +10,11 @@
  * https://azure.microsoft.com/en-us/documentation/templates/
  * https://azure.microsoft.com/ja-jp/documentation/templates/
 
+* Azure Resource Explorer
+ * https://resources.azure.com/
+
+* Azure Resource Manager Template Visualizer (ArmViz)
+ * http://armviz.io/
+
 * Azure Resource Manager (ARM) によるソリューションの実践展開
  * https://docs.com/user313939/c50a81c6-5b7d-4aa2-92ba-982d1721e559/azure-resource-manager-arm
