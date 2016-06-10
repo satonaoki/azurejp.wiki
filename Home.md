@@ -59,6 +59,7 @@ azurejp - Azure関連リンクまとめ
  * Azure SQL Server Stretch Database
 
 * Analytics (分析)
+ * [Cortana Intelligence Suite](https://github.com/satonaoki/azurejp/wiki/Cortana-Intelligence-Suite)
  * Azure Data Lake Analytics
  * Azure Data Lake Store
  * Azure HDInsight
