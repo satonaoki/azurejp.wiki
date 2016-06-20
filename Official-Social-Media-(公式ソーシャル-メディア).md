@@ -23,4 +23,5 @@
  * https://twitter.com/MSFTAzureMedia
  * https://twitter.com/azuread
  * https://twitter.com/AzureBackup
+ * https://twitter.com/AzureAutomation
 
