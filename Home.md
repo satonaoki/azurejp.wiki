@@ -20,6 +20,8 @@ azurejp - Azure関連リンクまとめ
 
 * [Security (セキュリティ)](https://github.com/satonaoki/azurejp/wiki/Security-(%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3))
 
+* [Network (ネットワーク)](https://github.com/satonaoki/azurejp/wiki/Network-(%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF))
+
 * [Support (サポート)](https://github.com/satonaoki/azurejp/wiki/Support-(%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88))
 
 * [Cloud Design Patterns (クラウド デザイン パターン)](https://github.com/satonaoki/azurejp/wiki/Cloud-Design-Patterns-(%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3-%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3))
