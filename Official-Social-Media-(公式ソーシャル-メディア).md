@@ -24,4 +24,5 @@
  * https://twitter.com/azuread
  * https://twitter.com/AzureBackup
  * https://twitter.com/AzureAutomation
+ * https://twitter.com/azurestreaming
 
