@@ -1,6 +1,6 @@
 * Blog
  * https://azure.microsoft.com/en-us/blog/
- * http://blogs.msdn.com/b/satonaoki/
+ * https://azurejp.azurewebsites.net/ (自動まとめ)
  * http://blogs.technet.com/b/mssvrpmj/
  * http://blogs.msdn.com/b/devamm/archive/tags/azure+blog/
  * http://blogs.technet.com/b/jpitpro/archive/tags/azure+blog/
