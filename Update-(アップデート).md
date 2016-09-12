@@ -2,6 +2,9 @@
  * https://azure.microsoft.com/en-us/updates/
  * https://azureupdatesj.wordpress.com/
 
+* さとうなおきの「週刊Azureなう」
+ * http://japan.zdnet.com/cloud/sp_16azurenow/
+
 * ACE Azureアップデート情報
  * http://a-c-e.biz/activity/update.html
  * https://satonaoki.wordpress.com/tag/azureupdate/
