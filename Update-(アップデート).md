@@ -3,8 +3,8 @@
  * https://azureupdatesj.wordpress.com/
 
 * ACE Azureアップデート情報
+ * http://a-c-e.biz/activity/update.html
  * https://satonaoki.wordpress.com/tag/azureupdate/
- * http://a-c-e.biz/activity/update/
  * https://docs.com/satonaoki/9280/azure-council-experts-ace-microsoft-azure
  * http://www.slideshare.net/search/?q=azureupdate
 
