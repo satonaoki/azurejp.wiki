@@ -69,6 +69,7 @@ azurejp - Azure関連リンクまとめ
  * Azure Stream Analytics
  * Azure Data Factory
  * Azure Data Catalog
+ * Microsoft Cognitive Services
 
 * Internet of Things (IoT)
  * Azure IoT Suite
