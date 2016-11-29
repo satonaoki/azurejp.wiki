@@ -62,6 +62,7 @@ azurejp - Azure関連リンクまとめ
 
 * Analytics (分析)
  * [Cortana Intelligence Suite](https://github.com/satonaoki/azurejp/wiki/Cortana-Intelligence-Suite)
+ * [Microsoft Cognitive Services](https://github.com/satonaoki/azurejp/wiki/Microsoft-Cognitive-Services)
  * Azure Data Lake Analytics
  * Azure Data Lake Store
  * Azure HDInsight
@@ -69,7 +70,6 @@ azurejp - Azure関連リンクまとめ
  * Azure Stream Analytics
  * Azure Data Factory
  * Azure Data Catalog
- * Microsoft Cognitive Services
 
 * Internet of Things (IoT)
  * Azure IoT Suite
