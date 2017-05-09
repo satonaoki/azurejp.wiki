@@ -1,7 +1,7 @@
 * Documentation (ドキュメント)
- * https://azure.microsoft.com/en-us/documentation/
- * https://azure.microsoft.com/ja-jp/documentation/
- * https://msdn.microsoft.com/ja-jp/windowsazure
+ - https://azure.microsoft.com/en-us/documentation/
+ - https://azure.microsoft.com/ja-jp/documentation/
+ - https://msdn.microsoft.com/ja-jp/windowsazure
 
 * Slide Series (スライド シリーズ)
  * https://www.microsoft.com/ja-jp/server-cloud/azure/Try/presentation.aspx
