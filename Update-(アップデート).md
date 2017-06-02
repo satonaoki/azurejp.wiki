@@ -1,36 +1,48 @@
-* Service Updates (サービス アップデート)
- * https://azure.microsoft.com/en-us/updates/
- * https://azureupdatesj.wordpress.com/
+# Azure Service Updates (サービス アップデート)
 
-* さとうなおきの「週刊Azureなう」
- * http://japan.zdnet.com/cloud/sp_16azurenow/
+* https://azure.microsoft.com/updates/
+* https://azureupdatesj.wordpress.com/
 
-* ACE Azureアップデート情報
- * http://a-c-e.biz/activity/update.html
- * https://satonaoki.wordpress.com/tag/azureupdate/
- * https://docs.com/satonaoki/9280/azure-council-experts-ace-microsoft-azure
- * http://www.slideshare.net/search/?q=azureupdate
+# Azure Roadmap (ロードマップ)
 
-* オンデマンド セミナー「Azure 最新機能アップデート」
- * https://technet.microsoft.com/ja-jp/mt622143#azure
+* https://azure.microsoft.com/roadmap/
 
-* Official Blog (公式ブログ)
- * https://azure.microsoft.com/en-us/blog/
- * http://blogs.msdn.com/b/satonaoki/
- * http://blogs.technet.com/b/mssvrpmj/
- * http://blogs.msdn.com/b/devamm/archive/tags/azure+blog/
- * http://blogs.technet.com/b/jpitpro/archive/tags/azure+blog/
- * http://blogs.msdn.com/b/visualstudio_jpn/archive/tags/azure/
+# ACE Azureアップデート情報
 
-* クラウド プラットフォーム ロードマップ (Cloud Platform roadmap)
- * https://www.microsoft.com/en-us/server-cloud/roadmap/
+* http://a-c-e.biz/activity/update.html
+* https://satonaoki.wordpress.com/tag/azureupdate/
+* http://www.slideshare.net/search/?q=azureupdate
+
+# オンデマンド セミナー「Azure 最新機能アップデート」
+
+* https://technet.microsoft.com/ja-jp/mt622143#azure
+
+# Official Blog (公式ブログ)
+
+* https://azure.microsoft.com/en-us/blog/
+* http://blogs.msdn.com/b/satonaoki/
+* http://blogs.technet.com/b/mssvrpmj/
+* http://blogs.msdn.com/b/devamm/archive/tags/azure+blog/
+* http://blogs.technet.com/b/jpitpro/archive/tags/azure+blog/
+* http://blogs.msdn.com/b/visualstudio_jpn/archive/tags/azure/
+
+# クラウド プラットフォーム ロードマップ (Cloud Platform roadmap)
+
+* https://www.microsoft.com/en-us/server-cloud/roadmap/
  * https://www.microsoft.com/ja-jp/server-cloud/roadmap/
 
-* @IT Microsoft Azure最新機能フォローアップ
- * http://www.atmarkit.co.jp/ait/series/1845/
+# さとうなおきの「週刊Azureなう」
 
-* ブチザッキ
- * https://buchizo.wordpress.com/tag/update/
+* http://japan.zdnet.com/cloud/sp_16azurenow/
 
-* Azureアップデートに付いて行く会
- * https://www.facebook.com/groups/1641913796067434/
+# @IT Microsoft Azure最新機能フォローアップ
+
+* http://www.atmarkit.co.jp/ait/series/1845/
+
+# ブチザッキ
+
+* https://buchizo.wordpress.com/tag/update/
+
+# Azureアップデートに付いて行く会
+
+* https://www.facebook.com/groups/1641913796067434/
