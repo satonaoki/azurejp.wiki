@@ -26,10 +26,10 @@
 * http://blogs.technet.com/b/jpitpro/archive/tags/azure+blog/
 * http://blogs.msdn.com/b/visualstudio_jpn/archive/tags/azure/
 
-# クラウド プラットフォーム ロードマップ (Cloud Platform roadmap)
+# Cloud Platform roadmap (クラウド プラットフォーム ロードマップ)
 
-* https://www.microsoft.com/en-us/server-cloud/roadmap/
- * https://www.microsoft.com/ja-jp/server-cloud/roadmap/
+* https://www.microsoft.com/en-us/cloud-platform/roadmap-recently-available
+* https://www.microsoft.com/ja-jp/cloud-platform/roadmap-recently-available
 
 # さとうなおきの「週刊Azureなう」
 
